@@ -3,7 +3,7 @@ Ik had al vrij snel een leuk idee in mijn hoofd en deze ben ik gaan schetsen. Om
 
 ![Screenshot 2023-11-19 at 15 07 01](https://github.com/xxdaniquee/look-and-feel-corporate-identity/assets/128936068/a45e55fe-ee36-4627-b6d7-48ce06305c2b)
 
-Om een goede basis te maken voor mijn code heb ik een breakdownschets gemaakt. Dit geeft mij een goed beeld van de verdeling van de elementen:
+Om een goede basis te maken voor mijn code heb ik een breakdownschets gemaakt. Dit geeft mij een goed beeld van de verdeling van de elementen: <br>
 ![Screenshot 2023-11-19 at 15 08 31](https://github.com/xxdaniquee/look-and-feel-corporate-identity/assets/128936068/86675080-9031-4580-9f31-b555437f88df)
 
 ## Help een buur sectie
