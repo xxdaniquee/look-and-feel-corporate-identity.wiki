@@ -1,0 +1,2 @@
+Aan de hand van de feedback van de laatste sprint review waarbij de opdrachtgever aan gaf dat zij het gedeelte met het vraag en aanbod uit de buurt nog mist en het kiezen van een user story: _Als buurtbewoner uit Amsterdam West zou ik mijzelf willen aanmelden bij verschillende initiatieven_ ga ik weer aan de slag met een nieuw ontwerp voor De Hallen. 
+Het was dus weer tijd om te brainstormen. 
